@@ -1,0 +1,1 @@
+import{_ as a,b as t,c as o,H as s}from"./chunks/framework.D-fjfqwl.js";const h=JSON.parse('{"title":"AGENTS.md","description":"","frontmatter":{},"headers":[],"relativePath":"AGENTS.md","filePath":"AGENTS.md"}'),d={name:"AGENTS.md"};function n(l,e,i,r,c,p){return t(),o("div",null,[...e[0]||(e[0]=[s("",19)])])}const u=a(d,[["render",n]]);export{h as __pageData,u as default};
